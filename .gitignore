@@ -1,0 +1,34 @@
+# ══ Secrets ══
+.env
+*.env
+
+# ══ Runtime data (JSON files) ══
+shop_*.json
+*.lock
+
+# ══ Images / uploads ══
+shop_khqr_bg.jpg
+*.jpg
+*.png
+
+# ══ Python ══
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# ══ Pydroid / Termux ══
+.pydroid3/
+.termux/
+
+# ══ OS ══
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ══ Logs ══
+*.log
